@@ -14,6 +14,7 @@ const Game: React.FC<GameProps> = ({ categoryFile, onBack }) => {
   const [feedback, setFeedback] = useState<{ message: string; isError: boolean } | null>(null);
   const [score, setScore] = useState(0);
   const [isFinished, setIsFinished] = useState(false);
+  const [showHeatmap, setShowHeatmap] = useState(false);
 
   useEffect(() => {
     fetch(`${import.meta.env.BASE_URL}data/${categoryFile}`)
@@ -93,7 +94,21 @@ const Game: React.FC<GameProps> = ({ categoryFile, onBack }) => {
         </div>
       )}
 
-      <MatrixGrid words={shuffledWords} onWordClick={handleWordClick} />
+      <div className="game-controls">
+        <button 
+          className={`heatmap-toggle ${showHeatmap ? 'active' : ''}`}
+          onClick={() => setShowHeatmap(!showHeatmap)}
+        >
+          {showHeatmap ? 'Hide Heatmap' : 'Show Heatmap'}
+        </button>
+      </div>
+
+      <MatrixGrid 
+        words={shuffledWords} 
+        onWordClick={handleWordClick} 
+        showHeatmap={showHeatmap}
+        correctWord={currentPhrase.correct}
+      />
 
       <button onClick={onBack} className="back-button">Quit</button>
     </div>
