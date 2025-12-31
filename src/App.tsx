@@ -11,7 +11,7 @@ function App() {
   const [showAbout, setShowAbout] = useState(false)
 
   useEffect(() => {
-    fetch(`${import.meta.env.BASE_URL}data/categories.json`)
+    fetch(`${import.meta.env.BASE_URL}data/categories.json?v=${new Date().getTime()}`)
       .then(res => res.json())
       .then(data => setCategories(data))
   }, [])

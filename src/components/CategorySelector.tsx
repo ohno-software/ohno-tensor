@@ -11,17 +11,25 @@ const CategorySelector: React.FC<CategorySelectorProps> = ({ categories, onSelec
     <div className="category-selector">
       <h2>Select a Category</h2>
       <div className="category-list">
-        {categories.map((cat) => (
-          <button 
-            key={cat.file} 
-            onClick={() => onSelect(cat.file)} 
-            className="category-button"
-            style={cat.color ? { borderColor: cat.color, color: cat.color } : {}}
-          >
-            <span className="category-name">{cat.name}</span>
-            {cat.ageRange && <span className="age-range">{cat.ageRange}</span>}
-          </button>
-        ))}
+        {categories.map((cat) => {
+          // Fallback for transition period or cache issues
+          const name = typeof cat === 'string' ? cat.replace('.json', '').replace(/-/g, ' ') : cat.name;
+          const file = typeof cat === 'string' ? cat : cat.file;
+          const color = typeof cat === 'string' ? undefined : cat.color;
+          const ageRange = typeof cat === 'string' ? undefined : cat.ageRange;
+
+          return (
+            <button 
+              key={file} 
+              onClick={() => onSelect(file)} 
+              className="category-button"
+              style={color ? { borderColor: color, color: color } : {}}
+            >
+              <span className="category-name">{name}</span>
+              {ageRange && <span className="age-range">{ageRange}</span>}
+            </button>
+          );
+        })}
       </div>
     </div>
   );
