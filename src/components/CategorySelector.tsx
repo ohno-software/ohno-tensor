@@ -2,7 +2,7 @@ import React from 'react';
 import type { CategoryManifestItem } from '../types';
 
 interface CategorySelectorProps {
-  categories: CategoryManifestItem[];
+  categories: (CategoryManifestItem | string)[];
   onSelect: (categoryFile: string) => void;
 }
 
@@ -13,10 +13,11 @@ const CategorySelector: React.FC<CategorySelectorProps> = ({ categories, onSelec
       <div className="category-list">
         {categories.map((cat) => {
           // Fallback for transition period or cache issues
-          const name = typeof cat === 'string' ? cat.replace('.json', '').replace(/-/g, ' ') : cat.name;
-          const file = typeof cat === 'string' ? cat : cat.file;
-          const color = typeof cat === 'string' ? undefined : cat.color;
-          const ageRange = typeof cat === 'string' ? undefined : cat.ageRange;
+          const isString = typeof cat === 'string';
+          const name = isString ? (cat as string).replace('.json', '').replace(/-/g, ' ') : (cat as CategoryManifestItem).name;
+          const file = isString ? (cat as string) : (cat as CategoryManifestItem).file;
+          const color = isString ? undefined : (cat as CategoryManifestItem).color;
+          const ageRange = isString ? undefined : (cat as CategoryManifestItem).ageRange;
 
           return (
             <button 

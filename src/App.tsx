@@ -6,7 +6,7 @@ import About from './components/About'
 import type { CategoryManifestItem } from './types'
 
 function App() {
-  const [categories, setCategories] = useState<CategoryManifestItem[]>([])
+  const [categories, setCategories] = useState<(CategoryManifestItem | string)[]>([])
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null)
   const [showAbout, setShowAbout] = useState(false)
 
