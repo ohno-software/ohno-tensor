@@ -16,7 +16,7 @@ const Game: React.FC<GameProps> = ({ categoryFile, onBack }) => {
   const [isFinished, setIsFinished] = useState(false);
 
   useEffect(() => {
-    fetch(`/data/${categoryFile}`)
+    fetch(`${import.meta.env.BASE_URL}data/${categoryFile}`)
       .then((res) => res.json())
       .then((json) => setData(json));
   }, [categoryFile]);

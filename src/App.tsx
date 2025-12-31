@@ -8,7 +8,7 @@ function App() {
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null)
 
   useEffect(() => {
-    fetch('/data/categories.json')
+    fetch(`${import.meta.env.BASE_URL}data/categories.json`)
       .then(res => res.json())
       .then(data => setCategories(data))
   }, [])
