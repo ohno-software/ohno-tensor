@@ -47,7 +47,7 @@ const About: React.FC<AboutProps> = ({ onBack }) => {
           </p>
           <p>
             When you enable the <strong>Heatmap</strong>, you see the same grid of 
-            possibilities an AI would use, but you make the final choice.
+            probabilities an AI would use, but, this time, YOU make the final choice.
           </p>
         </section>
       </div>
