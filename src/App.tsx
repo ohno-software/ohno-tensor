@@ -1,0 +1,44 @@
+import { useState, useEffect } from 'react'
+import './App.css'
+import CategorySelector from './components/CategorySelector'
+import Game from './components/Game'
+
+function App() {
+  const [categories, setCategories] = useState<string[]>([])
+  const [selectedCategory, setSelectedCategory] = useState<string | null>(null)
+
+  useEffect(() => {
+    fetch('/data/categories.json')
+      .then(res => res.json())
+      .then(data => setCategories(data))
+  }, [])
+
+  return (
+    <div className="app-container">
+      <header>
+        <h1>ohno-tensor</h1>
+        <p className="subtitle">Human Completion Engine</p>
+      </header>
+
+      <main>
+        {!selectedCategory ? (
+          <CategorySelector 
+            categories={categories} 
+            onSelect={(cat) => setSelectedCategory(cat)} 
+          />
+        ) : (
+          <Game 
+            categoryFile={selectedCategory} 
+            onBack={() => setSelectedCategory(null)} 
+          />
+        )}
+      </main>
+
+      <footer>
+        <p>&copy; 2025 ohno-tensor</p>
+      </footer>
+    </div>
+  )
+}
+
+export default App

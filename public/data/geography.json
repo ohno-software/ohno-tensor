@@ -1,0 +1,55 @@
+{
+  "category": "Geography",
+  "phrases": [
+    {
+      "text": "The Amazon ",
+      "correct": "River",
+      "distractors": ["Forest", "Jungle", "Rain", "Tree", "Land", "Sea", "Ocean", "Lake", "Mountain", "Hill", "Valley", "Desert", "Island", "City"]
+    },
+    {
+      "text": "Mount ",
+      "correct": "Everest",
+      "distractors": ["Fuji", "Kilimanjaro", "Rainier", "Whitney", "Cook", "Blanc", "Elbrus", "Denali", "Logan", "Vinson", "Puncak", "K2", "Lhotse", "Makalu"]
+    },
+    {
+      "text": "The Sahara ",
+      "correct": "Desert",
+      "distractors": ["Sand", "Heat", "Sun", "Land", "Sea", "Ocean", "Lake", "River", "Mountain", "Hill", "Valley", "Forest", "Jungle", "Island"]
+    },
+    {
+      "text": "The Pacific ",
+      "correct": "Ocean",
+      "distractors": ["Sea", "Lake", "River", "Water", "Land", "Island", "Coast", "Beach", "Wave", "Tide", "Storm", "Wind", "Rain", "Sun"]
+    },
+    {
+      "text": "The Grand ",
+      "correct": "Canyon",
+      "distractors": ["Valley", "Hill", "Mountain", "River", "Lake", "Desert", "Land", "Sea", "Ocean", "Park", "State", "City", "Wall", "Bridge"]
+    },
+    {
+      "text": "The Nile ",
+      "correct": "River",
+      "distractors": ["Delta", "Valley", "Desert", "Egypt", "Africa", "Land", "Sea", "Ocean", "Lake", "Mountain", "Hill", "Forest", "Jungle", "Island"]
+    },
+    {
+      "text": "The Great Barrier ",
+      "correct": "Reef",
+      "distractors": ["Wall", "Sea", "Ocean", "Water", "Fish", "Coral", "Island", "Coast", "Beach", "Wave", "Tide", "Storm", "Wind", "Rain"]
+    },
+    {
+      "text": "The North ",
+      "correct": "Pole",
+      "distractors": ["Star", "Sea", "Land", "Ice", "Snow", "Cold", "Winter", "Wind", "Rain", "Storm", "Sun", "Moon", "Earth", "Axis"]
+    },
+    {
+      "text": "The Eiffel ",
+      "correct": "Tower",
+      "distractors": ["Bridge", "Wall", "Gate", "Arch", "Palace", "Castle", "Church", "House", "City", "Paris", "France", "Europe", "World", "Landmark"]
+    },
+    {
+      "text": "The Statue of ",
+      "correct": "Liberty",
+      "distractors": ["Freedom", "Peace", "Justice", "Truth", "Unity", "Power", "State", "City", "New York", "USA", "America", "World", "History", "Island"]
+    }
+  ]
+}

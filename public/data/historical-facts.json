@@ -1,0 +1,55 @@
+{
+  "category": "Historical Facts",
+  "phrases": [
+    {
+      "text": "The Great Wall of ",
+      "correct": "China",
+      "distractors": ["India", "Rome", "Egypt", "Greece", "Japan", "Korea", "Russia", "France", "Spain", "Mexico", "Peru", "USA", "UK", "Germany"]
+    },
+    {
+      "text": "The Declaration of ",
+      "correct": "Independence",
+      "distractors": ["War", "Peace", "Rights", "Freedom", "Liberty", "Truth", "Justice", "Law", "Unity", "Power", "State", "Nation", "People", "History"]
+    },
+    {
+      "text": "The French ",
+      "correct": "Revolution",
+      "distractors": ["War", "Empire", "King", "Queen", "Army", "Navy", "Land", "Sea", "City", "Paris", "France", "Europe", "World", "History"]
+    },
+    {
+      "text": "The Roman ",
+      "correct": "Empire",
+      "distractors": ["City", "State", "Army", "Navy", "King", "Queen", "God", "Law", "Road", "Wall", "War", "Peace", "Land", "Sea"]
+    },
+    {
+      "text": "The Industrial ",
+      "correct": "Revolution",
+      "distractors": ["Age", "Era", "Time", "Change", "Growth", "Power", "Work", "Factory", "Machine", "Steam", "Coal", "Iron", "Steel", "Oil"]
+    },
+    {
+      "text": "The Magna ",
+      "correct": "Carta",
+      "distractors": ["Law", "Rule", "Book", "Page", "Word", "Sign", "Seal", "King", "Lord", "Land", "Free", "Right", "Truth", "Fact"]
+    },
+    {
+      "text": "The Cold ",
+      "correct": "War",
+      "distractors": ["Ice", "Snow", "Winter", "Wind", "Rain", "Storm", "Heat", "Fire", "Sun", "Moon", "Star", "Night", "Day", "Time"]
+    },
+    {
+      "text": "The Renaissance was a period of ",
+      "correct": "rebirth",
+      "distractors": ["war", "peace", "growth", "change", "art", "science", "light", "dark", "old", "new", "life", "death", "truth", "faith"]
+    },
+    {
+      "text": "The Titanic hit an ",
+      "correct": "iceberg",
+      "distractors": ["island", "rock", "ship", "whale", "wave", "storm", "reef", "wall", "dock", "pier", "boat", "sea", "ocean", "land"]
+    },
+    {
+      "text": "The Wright brothers flew the first ",
+      "correct": "airplane",
+      "distractors": ["kite", "bird", "glider", "balloon", "ship", "car", "train", "bike", "rocket", "jet", "drone", "wing", "engine", "propeller"]
+    }
+  ]
+}

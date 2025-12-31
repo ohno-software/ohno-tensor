@@ -1,0 +1,55 @@
+{
+  "category": "Technology",
+  "phrases": [
+    {
+      "text": "World Wide ",
+      "correct": "Web",
+      "distractors": ["Net", "Link", "Site", "Page", "Data", "Info", "Space", "World", "Global", "Digital", "Online", "Cloud", "System", "Network"]
+    },
+    {
+      "text": "Artificial ",
+      "correct": "Intelligence",
+      "distractors": ["Life", "Mind", "Brain", "System", "Power", "Future", "World", "Data", "Logic", "Code", "Robot", "Machine", "Digital", "Smart"]
+    },
+    {
+      "text": "Silicon ",
+      "correct": "Valley",
+      "distractors": ["Hill", "Mountain", "River", "Lake", "City", "State", "Land", "Sea", "Sky", "Space", "World", "Center", "Hub", "Park"]
+    },
+    {
+      "text": "Open ",
+      "correct": "Source",
+      "distractors": ["Code", "Data", "Mind", "World", "System", "Link", "Site", "Page", "File", "Folder", "Key", "Door", "Way", "Path"]
+    },
+    {
+      "text": "Cloud ",
+      "correct": "Computing",
+      "distractors": ["Storage", "Data", "System", "Network", "Power", "Future", "World", "Space", "Sky", "Rain", "Storm", "Wind", "Light", "Sun"]
+    },
+    {
+      "text": "Machine ",
+      "correct": "Learning",
+      "distractors": ["Thinking", "Doing", "Acting", "Seeing", "Hearing", "Feeling", "Knowing", "Being", "Working", "Running", "Moving", "Growing", "Changing", "Future"]
+    },
+    {
+      "text": "Virtual ",
+      "correct": "Reality",
+      "distractors": ["World", "Life", "Space", "Time", "Dream", "Hope", "Fear", "Truth", "Fact", "Game", "Show", "View", "Look", "Feel"]
+    },
+    {
+      "text": "Internet of ",
+      "correct": "Things",
+      "distractors": ["People", "Data", "World", "Life", "Space", "Time", "Links", "Sites", "Pages", "Files", "Folders", "Keys", "Doors", "Ways"]
+    },
+    {
+      "text": "Big ",
+      "correct": "Data",
+      "distractors": ["Info", "System", "Network", "World", "Life", "Space", "Time", "Future", "Power", "Energy", "Force", "Law", "Rule", "Fact"]
+    },
+    {
+      "text": "Cyber ",
+      "correct": "Security",
+      "distractors": ["Space", "World", "Life", "Time", "Future", "Power", "Energy", "Force", "Law", "Rule", "Fact", "Truth", "Peace", "War"]
+    }
+  ]
+}

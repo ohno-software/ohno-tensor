@@ -1,0 +1,55 @@
+{
+  "category": "Movie Lines",
+  "phrases": [
+    {
+      "text": "May the Force be with ",
+      "correct": "you",
+      "distractors": ["us", "me", "them", "all", "now", "always", "here", "there", "life", "peace", "war", "truth", "faith", "hope"]
+    },
+    {
+      "text": "I'm going to make him an offer he can't ",
+      "correct": "refuse",
+      "distractors": ["deny", "ignore", "forget", "miss", "take", "lose", "break", "stop", "kill", "hate", "love", "fear", "know", "see"]
+    },
+    {
+      "text": "Here's looking at you, ",
+      "correct": "kid",
+      "distractors": ["girl", "love", "friend", "darling", "baby", "sweetie", "honey", "dear", "man", "boy", "son", "daughter", "wife", "star"]
+    },
+    {
+      "text": "You're gonna need a bigger ",
+      "correct": "boat",
+      "distractors": ["ship", "gun", "car", "plane", "house", "team", "net", "hook", "line", "sinker", "ocean", "sea", "water", "fish"]
+    },
+    {
+      "text": "There's no place like ",
+      "correct": "home",
+      "distractors": ["here", "there", "this", "that", "earth", "world", "life", "peace", "love", "heaven", "hell", "space", "time", "now"]
+    },
+    {
+      "text": "I'll be ",
+      "correct": "back",
+      "distractors": ["there", "here", "gone", "ready", "waiting", "watching", "coming", "going", "staying", "living", "dying", "fighting", "winning", "losing"]
+    },
+    {
+      "text": "Houston, we have a ",
+      "correct": "problem",
+      "distractors": ["situation", "crisis", "issue", "message", "signal", "report", "view", "landing", "launch", "mission", "success", "failure", "error", "warning"]
+    },
+    {
+      "text": "Keep your friends close, but your enemies ",
+      "correct": "closer",
+      "distractors": ["away", "near", "hidden", "known", "gone", "dead", "safe", "quiet", "loud", "fast", "slow", "ready", "alert", "behind"]
+    },
+    {
+      "text": "You talking to ",
+      "correct": "me",
+      "distractors": ["him", "her", "us", "them", "you", "all", "now", "here", "there", "who", "what", "why", "how", "when"]
+    },
+    {
+      "text": "Life is like a box of ",
+      "correct": "chocolates",
+      "distractors": ["candies", "sweets", "toys", "gifts", "surprises", "dreams", "hopes", "fears", "lies", "truths", "stories", "books", "movies", "games"]
+    }
+  ]
+}

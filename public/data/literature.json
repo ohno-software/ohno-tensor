@@ -1,0 +1,55 @@
+{
+  "category": "Literature",
+  "phrases": [
+    {
+      "text": "Call me ",
+      "correct": "Ishmael",
+      "distractors": ["John", "Paul", "George", "Ringo", "David", "James", "Robert", "William", "Richard", "Joseph", "Thomas", "Charles", "Daniel", "Matthew"]
+    },
+    {
+      "text": "It was the best of times, it was the worst of ",
+      "correct": "times",
+      "distractors": ["days", "years", "lives", "worlds", "places", "ways", "ends", "starts", "hopes", "fears", "dreams", "stories", "books", "pages"]
+    },
+    {
+      "text": "All animals are equal, but some animals are more equal than ",
+      "correct": "others",
+      "distractors": ["them", "us", "you", "me", "all", "most", "few", "none", "some", "many", "rest", "group", "class", "kind"]
+    },
+    {
+      "text": "Elementary, my dear ",
+      "correct": "Watson",
+      "distractors": ["friend", "boy", "son", "man", "sir", "lord", "king", "doctor", "partner", "helper", "fellow", "mate", "chap", "lad"]
+    },
+    {
+      "text": "To thine own self be ",
+      "correct": "true",
+      "distractors": ["good", "kind", "wise", "smart", "real", "best", "near", "far", "strong", "brave", "free", "fair", "just", "right"]
+    },
+    {
+      "text": "The pen is mightier than the ",
+      "correct": "sword",
+      "distractors": ["gun", "knife", "axe", "spear", "bow", "shield", "war", "army", "navy", "king", "law", "word", "book", "page"]
+    },
+    {
+      "text": "Big Brother is watching ",
+      "correct": "you",
+      "distractors": ["us", "me", "them", "all", "now", "here", "there", "always", "everywhere", "everything", "everyone", "nothing", "no-one", "someone"]
+    },
+    {
+      "text": "A tale told by an idiot, full of sound and ",
+      "correct": "fury",
+      "distractors": ["noise", "shouts", "cries", "words", "lies", "truths", "dreams", "hopes", "fears", "hate", "love", "life", "death", "time"]
+    },
+    {
+      "text": "Parting is such sweet ",
+      "correct": "sorrow",
+      "distractors": ["pain", "sadness", "grief", "loss", "love", "joy", "peace", "hope", "dream", "fear", "hate", "life", "death", "time"]
+    },
+    {
+      "text": "Double, double toil and ",
+      "correct": "trouble",
+      "distractors": ["bubble", "fire", "burn", "cauldron", "magic", "spell", "witch", "ghost", "spirit", "night", "dark", "fear", "hate", "death"]
+    }
+  ]
+}

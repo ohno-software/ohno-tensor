@@ -1,0 +1,55 @@
+{
+  "category": "Song Lyrics",
+  "phrases": [
+    {
+      "text": "Yesterday, all my troubles seemed so far ",
+      "correct": "away",
+      "distractors": ["gone", "lost", "near", "here", "now", "past", "back", "long", "small", "few", "none", "all", "some", "more"]
+    },
+    {
+      "text": "Imagine all the ",
+      "correct": "people",
+      "distractors": ["world", "life", "peace", "love", "dreams", "hopes", "souls", "hearts", "minds", "children", "nations", "lands", "skies", "stars"]
+    },
+    {
+      "text": "Don't stop ",
+      "correct": "believin'",
+      "distractors": ["dreaming", "hoping", "loving", "living", "trying", "moving", "dancing", "singing", "running", "fighting", "winning", "feeling", "thinking", "knowing"]
+    },
+    {
+      "text": "Hello from the other ",
+      "correct": "side",
+      "distractors": ["world", "life", "room", "place", "time", "way", "end", "part", "land", "sea", "sky", "heart", "mind", "soul"]
+    },
+    {
+      "text": "I will always love ",
+      "correct": "you",
+      "distractors": ["her", "him", "them", "us", "me", "life", "music", "this", "that", "now", "here", "there", "all", "more"]
+    },
+    {
+      "text": "Every breath you ",
+      "correct": "take",
+      "distractors": ["make", "give", "have", "need", "feel", "know", "see", "hear", "want", "keep", "lose", "find", "hold", "save"]
+    },
+    {
+      "text": "Sweet Caroline, good times never seemed so ",
+      "correct": "good",
+      "distractors": ["great", "fine", "real", "true", "near", "far", "long", "short", "fast", "slow", "bright", "clear", "sweet", "kind"]
+    },
+    {
+      "text": "Bohemian Rhapsody: Is this the real ",
+      "correct": "life",
+      "distractors": ["world", "dream", "truth", "game", "show", "story", "time", "place", "way", "end", "start", "hope", "fear", "love"]
+    },
+    {
+      "text": "Like a rolling ",
+      "correct": "stone",
+      "distractors": ["ball", "hill", "wave", "wind", "cloud", "star", "leaf", "bird", "train", "car", "road", "river", "sea", "tide"]
+    },
+    {
+      "text": "Purple rain, purple ",
+      "correct": "rain",
+      "distractors": ["sky", "haze", "mist", "cloud", "storm", "wind", "light", "sun", "moon", "star", "night", "day", "dream", "love"]
+    }
+  ]
+}

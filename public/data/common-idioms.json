@@ -1,0 +1,55 @@
+{
+  "category": "Common Idioms",
+  "phrases": [
+    {
+      "text": "A piece of ",
+      "correct": "cake",
+      "distractors": ["pie", "bread", "meat", "fruit", "candy", "sweet", "work", "life", "time", "space", "mind", "heart", "soul", "truth"]
+    },
+    {
+      "text": "Break a ",
+      "correct": "leg",
+      "distractors": ["arm", "hand", "foot", "head", "heart", "bone", "rule", "law", "record", "glass", "door", "wall", "bridge", "way"]
+    },
+    {
+      "text": "Bite the ",
+      "correct": "bullet",
+      "distractors": ["dust", "hand", "tongue", "lip", "apple", "fruit", "meat", "bread", "cake", "pie", "sweet", "candy", "truth", "lie"]
+    },
+    {
+      "text": "Call it a ",
+      "correct": "day",
+      "distractors": ["night", "week", "month", "year", "time", "life", "job", "work", "play", "game", "show", "story", "book", "page"]
+    },
+    {
+      "text": "Cut to the ",
+      "correct": "chase",
+      "distractors": ["point", "end", "start", "bone", "heart", "mind", "soul", "truth", "fact", "way", "path", "road", "line", "part"]
+    },
+    {
+      "text": "Hit the ",
+      "correct": "sack",
+      "distractors": ["road", "hay", "books", "nail", "roof", "wall", "floor", "deck", "dirt", "dust", "trail", "spot", "mark", "jackpot"]
+    },
+    {
+      "text": "Let the cat out of the ",
+      "correct": "bag",
+      "distractors": ["box", "house", "room", "cage", "yard", "door", "window", "hat", "pocket", "hand", "mind", "heart", "soul", "truth"]
+    },
+    {
+      "text": "Once in a blue ",
+      "correct": "moon",
+      "distractors": ["sun", "star", "sky", "day", "night", "year", "time", "life", "dream", "hope", "fear", "truth", "fact", "way"]
+    },
+    {
+      "text": "Piece of ",
+      "correct": "mind",
+      "distractors": ["cake", "pie", "bread", "meat", "fruit", "candy", "sweet", "work", "life", "time", "space", "heart", "soul", "truth"]
+    },
+    {
+      "text": "Under the ",
+      "correct": "weather",
+      "distractors": ["sun", "moon", "stars", "sky", "rain", "storm", "wind", "cloud", "sea", "ocean", "land", "earth", "world", "life"]
+    }
+  ]
+}

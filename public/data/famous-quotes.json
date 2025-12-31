@@ -1,0 +1,55 @@
+{
+  "category": "Famous Quotes",
+  "phrases": [
+    {
+      "text": "To be, or not to ",
+      "correct": "be",
+      "distractors": ["see", "do", "live", "die", "stay", "go", "think", "feel", "act", "me", "we", "he", "she", "it"]
+    },
+    {
+      "text": "I think, therefore I ",
+      "correct": "am",
+      "distractors": ["was", "will", "do", "see", "know", "feel", "live", "act", "think", "exist", "stay", "go", "be", "can"]
+    },
+    {
+      "text": "The only thing we have to fear is fear ",
+      "correct": "itself",
+      "distractors": ["alone", "now", "again", "always", "today", "tomorrow", "within", "without", "here", "there", "everywhere", "nothing", "everything", "something"]
+    },
+    {
+      "text": "Ask not what your country can do for ",
+      "correct": "you",
+      "distractors": ["me", "us", "them", "him", "her", "all", "now", "here", "life", "peace", "war", "freedom", "truth", "justice"]
+    },
+    {
+      "text": "That's one small step for man, one giant leap for ",
+      "correct": "mankind",
+      "distractors": ["humanity", "people", "earth", "space", "moon", "world", "life", "future", "history", "time", "nature", "science", "peace", "all"]
+    },
+    {
+      "text": "I have a ",
+      "correct": "dream",
+      "distractors": ["plan", "hope", "goal", "wish", "vision", "idea", "thought", "feeling", "belief", "faith", "future", "life", "world", "peace"]
+    },
+    {
+      "text": "Stay hungry, stay ",
+      "correct": "foolish",
+      "distractors": ["smart", "wise", "young", "wild", "free", "strong", "brave", "happy", "calm", "cool", "fast", "ready", "alert", "focused"]
+    },
+    {
+      "text": "The journey of a thousand miles begins with a single ",
+      "correct": "step",
+      "distractors": ["walk", "move", "thought", "day", "breath", "word", "action", "goal", "dream", "hope", "start", "leap", "jump", "run"]
+    },
+    {
+      "text": "In the end, we will remember not the words of our enemies, but the silence of our ",
+      "correct": "friends",
+      "distractors": ["allies", "people", "leaders", "family", "neighbors", "brothers", "sisters", "children", "youth", "world", "history", "time", "peace", "truth"]
+    },
+    {
+      "text": "Be the change that you wish to see in the ",
+      "correct": "world",
+      "distractors": ["life", "future", "people", "earth", "nature", "society", "history", "time", "mirror", "others", "self", "heart", "mind", "soul"]
+    }
+  ]
+}

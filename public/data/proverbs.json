@@ -1,0 +1,55 @@
+{
+  "category": "Proverbs",
+  "phrases": [
+    {
+      "text": "A picture is worth a thousand ",
+      "correct": "words",
+      "distractors": ["books", "stories", "lives", "dreams", "hopes", "fears", "lies", "truths", "colors", "lines", "dots", "views", "looks", "eyes"]
+    },
+    {
+      "text": "Actions speak louder than ",
+      "correct": "words",
+      "distractors": ["voices", "sounds", "noise", "music", "songs", "cries", "shouts", "whispers", "thoughts", "feelings", "dreams", "hopes", "plans", "goals"]
+    },
+    {
+      "text": "All that glitters is not ",
+      "correct": "gold",
+      "distractors": ["silver", "bright", "real", "true", "good", "best", "new", "old", "rich", "poor", "light", "sun", "star", "gem"]
+    },
+    {
+      "text": "An apple a day keeps the doctor ",
+      "correct": "away",
+      "distractors": ["near", "here", "now", "busy", "happy", "sad", "sick", "well", "fast", "slow", "back", "gone", "lost", "found"]
+    },
+    {
+      "text": "Better late than ",
+      "correct": "never",
+      "distractors": ["early", "soon", "now", "fast", "slow", "always", "again", "once", "twice", "ever", "last", "first", "best", "worst"]
+    },
+    {
+      "text": "Don't count your chickens before they ",
+      "correct": "hatch",
+      "distractors": ["grow", "run", "eat", "sleep", "fly", "walk", "talk", "sing", "die", "live", "born", "lay", "cluck", "peck"]
+    },
+    {
+      "text": "Every cloud has a silver ",
+      "correct": "lining",
+      "distractors": ["edge", "side", "part", "view", "look", "feel", "hope", "dream", "light", "sun", "star", "moon", "rain", "storm"]
+    },
+    {
+      "text": "Practice makes ",
+      "correct": "perfect",
+      "distractors": ["better", "good", "best", "easy", "hard", "fast", "slow", "ready", "strong", "wise", "smart", "happy", "real", "true"]
+    },
+    {
+      "text": "The early bird catches the ",
+      "correct": "worm",
+      "distractors": ["bug", "fly", "seed", "food", "prey", "fish", "sun", "day", "light", "start", "best", "first", "prize", "win"]
+    },
+    {
+      "text": "When in Rome, do as the Romans ",
+      "correct": "do",
+      "distractors": ["say", "see", "know", "feel", "live", "act", "think", "eat", "sleep", "walk", "talk", "sing", "play", "work"]
+    }
+  ]
+}

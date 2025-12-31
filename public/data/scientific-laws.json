@@ -1,0 +1,55 @@
+{
+  "category": "Scientific Laws",
+  "phrases": [
+    {
+      "text": "For every action, there is an equal and opposite ",
+      "correct": "reaction",
+      "distractors": ["force", "motion", "energy", "power", "result", "effect", "change", "move", "push", "pull", "weight", "mass", "speed", "time"]
+    },
+    {
+      "text": "Energy cannot be created or ",
+      "correct": "destroyed",
+      "distractors": ["lost", "found", "made", "seen", "felt", "moved", "changed", "broken", "fixed", "kept", "saved", "used", "wasted", "hidden"]
+    },
+    {
+      "text": "E equals m c ",
+      "correct": "squared",
+      "distractors": ["cubed", "plus", "minus", "times", "over", "root", "power", "zero", "one", "two", "three", "four", "five", "six"]
+    },
+    {
+      "text": "Survival of the ",
+      "correct": "fittest",
+      "distractors": ["strongest", "fastest", "smartest", "best", "first", "last", "only", "few", "many", "all", "weakest", "slowest", "oldest", "youngest"]
+    },
+    {
+      "text": "The earth revolves around the ",
+      "correct": "sun",
+      "distractors": ["moon", "stars", "axis", "center", "galaxy", "space", "planets", "mars", "jupiter", "saturn", "venus", "mercury", "neptune", "uranus"]
+    },
+    {
+      "text": "Water boils at 100 degrees ",
+      "correct": "Celsius",
+      "distractors": ["Fahrenheit", "Kelvin", "heat", "hot", "warm", "cold", "zero", "high", "low", "fast", "slow", "now", "here", "there"]
+    },
+    {
+      "text": "Light travels in a straight ",
+      "correct": "line",
+      "distractors": ["path", "way", "wave", "beam", "ray", "direction", "speed", "time", "space", "void", "circle", "curve", "bend", "turn"]
+    },
+    {
+      "text": "An object at rest stays at ",
+      "correct": "rest",
+      "distractors": ["home", "peace", "work", "play", "move", "motion", "speed", "time", "space", "here", "there", "still", "quiet", "calm"]
+    },
+    {
+      "text": "The speed of ",
+      "correct": "light",
+      "distractors": ["sound", "wind", "time", "space", "earth", "sun", "moon", "stars", "life", "thought", "gravity", "force", "power", "energy"]
+    },
+    {
+      "text": "Gravity is a ",
+      "correct": "force",
+      "distractors": ["power", "energy", "law", "rule", "fact", "truth", "myth", "dream", "wave", "particle", "field", "space", "time", "mass"]
+    }
+  ]
+}
