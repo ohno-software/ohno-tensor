@@ -1,0 +1,17 @@
+{
+  "category": "Transportation",
+  "ageRange": "Ages 4-7",
+  "color": "#9c27b0",
+  "phrases": [
+    {"text": "A car has four", "correct": "wheels", "distractors": ["wings", "fins", "horns", "tails", "ears", "noses", "eyes", "arms", "legs", "toes", "teeth", "claws", "paws", "hooves"]},
+    {"text": "A plane flies in the", "correct": "sky", "distractors": ["water", "sand", "tree", "house", "road", "track", "tunnel", "bridge", "park", "store", "bank", "yard", "room", "desk"]},
+    {"text": "A boat floats on the", "correct": "water", "distractors": ["sky", "sand", "tree", "house", "road", "track", "tunnel", "bridge", "park", "store", "bank", "yard", "room", "desk"]},
+    {"text": "A train runs on a", "correct": "track", "distractors": ["road", "sky", "water", "tree", "house", "park", "store", "bank", "yard", "room", "desk", "bus", "car", "bike"]},
+    {"text": "A bike has two", "correct": "pedals", "distractors": ["wings", "fins", "horns", "tails", "ears", "noses", "eyes", "arms", "legs", "toes", "teeth", "claws", "paws", "hooves"]},
+    {"text": "A bus takes children to", "correct": "school", "distractors": ["the moon", "the sun", "the stars", "the ocean", "the jungle", "the farm", "the park", "the store", "the bank", "the yard", "the room", "the desk", "the bed", "the bath"]},
+    {"text": "A helicopter has spinning", "correct": "blades", "distractors": ["wheels", "wings", "fins", "horns", "tails", "ears", "noses", "eyes", "arms", "legs", "toes", "teeth", "claws", "paws"]},
+    {"text": "A rocket goes to", "correct": "space", "distractors": ["the store", "the bank", "the park", "the school", "the house", "the yard", "the room", "the desk", "the bed", "the bath", "the farm", "the jungle", "the ocean", "the city"]},
+    {"text": "A submarine goes under the", "correct": "ocean", "distractors": ["sky", "sand", "tree", "house", "road", "track", "tunnel", "bridge", "park", "store", "bank", "yard", "room", "desk"]},
+    {"text": "A tractor works on a", "correct": "farm", "distractors": ["city", "moon", "sun", "star", "ocean", "jungle", "school", "park", "store", "bank", "road", "hill", "cave", "nest"]}
+  ]
+}

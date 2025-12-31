@@ -2,9 +2,10 @@ import { useState, useEffect } from 'react'
 import './App.css'
 import CategorySelector from './components/CategorySelector'
 import Game from './components/Game'
+import type { CategoryManifestItem } from './types'
 
 function App() {
-  const [categories, setCategories] = useState<string[]>([])
+  const [categories, setCategories] = useState<CategoryManifestItem[]>([])
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null)
 
   useEffect(() => {

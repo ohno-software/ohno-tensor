@@ -1,0 +1,17 @@
+{
+  "category": "Bugs & Insects",
+  "ageRange": "Ages 5-8",
+  "color": "#8bc34a",
+  "phrases": [
+    {"text": "A bee makes sweet", "correct": "honey", "distractors": ["milk", "juice", "water", "soda", "tea", "coffee", "oil", "ink", "glue", "paint", "soup", "wine", "beer", "coke"]},
+    {"text": "A caterpillar turns into a", "correct": "butterfly", "distractors": ["moth", "fly", "bee", "ant", "bug", "spider", "worm", "snail", "slug", "beetle", "cricket", "grasshopper", "dragonfly", "ladybug"]},
+    {"text": "Ants live in an ant", "correct": "hill", "distractors": ["house", "tree", "cave", "hole", "nest", "barn", "shed", "box", "bag", "cup", "hat", "shoe", "car", "boat", "plane"]},
+    {"text": "A ladybug is red with black", "correct": "spots", "distractors": ["stripes", "stars", "lines", "dots", "squares", "circles", "hearts", "rings", "wings", "legs", "eyes", "ears", "noses", "mouths"]},
+    {"text": "A grasshopper can jump very", "correct": "high", "distractors": ["low", "fast", "slow", "far", "near", "up", "down", "left", "right", "inside", "outside", "around", "through", "long"]},
+    {"text": "Fireflies glow in the", "correct": "dark", "distractors": ["light", "sun", "day", "morning", "noon", "afternoon", "evening", "spring", "summer", "fall", "winter", "today", "tomorrow", "yesterday"]},
+    {"text": "A mosquito can", "correct": "bite", "distractors": ["sing", "dance", "read", "write", "draw", "paint", "play", "sleep", "eat", "drink", "run", "jump", "walk", "talk"]},
+    {"text": "A cricket makes a chirping", "correct": "sound", "distractors": ["light", "smell", "taste", "feel", "look", "color", "shape", "size", "weight", "heat", "cold", "wind", "rain", "snow"]},
+    {"text": "A dragonfly has four", "correct": "wings", "distractors": ["legs", "eyes", "ears", "noses", "mouths", "tails", "horns", "fins", "claws", "paws", "hooves", "spots", "stripes", "feathers"]},
+    {"text": "A worm lives in the", "correct": "dirt", "distractors": ["sky", "water", "tree", "house", "car", "boat", "plane", "box", "bag", "cup", "hat", "shoe", "bed", "road", "hill"]}
+  ]
+}

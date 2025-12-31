@@ -1,0 +1,17 @@
+{
+  "category": "Ocean Life",
+  "ageRange": "Ages 5-8",
+  "color": "#2196f3",
+  "phrases": [
+    {"text": "A shark has many sharp", "correct": "teeth", "distractors": ["toes", "fingers", "ears", "noses", "eyes", "wings", "horns", "claws", "paws", "hooves", "spots", "stripes", "feathers", "fur"]},
+    {"text": "The blue whale is the largest", "correct": "animal", "distractors": ["fish", "bird", "bug", "tree", "flower", "rock", "cloud", "star", "moon", "sun", "car", "boat", "plane", "house"]},
+    {"text": "An octopus has eight", "correct": "arms", "distractors": ["legs", "tails", "necks", "heads", "eyes", "ears", "noses", "mouths", "tongues", "teeth", "toes", "fingers", "wings", "fins"]},
+    {"text": "Fish breathe through their", "correct": "gills", "distractors": ["noses", "mouths", "ears", "eyes", "tails", "fins", "scales", "skin", "lungs", "hearts", "stomachs", "bones", "blood", "brains"]},
+    {"text": "A sea turtle has a hard", "correct": "shell", "distractors": ["skin", "fur", "hair", "feather", "scale", "bone", "tooth", "claw", "paw", "hoof", "tail", "wing", "fin", "horn"]},
+    {"text": "Crabs walk", "correct": "sideways", "distractors": ["forward", "backward", "up", "down", "fast", "slow", "high", "low", "left", "right", "inside", "outside", "around", "through"]},
+    {"text": "Dolphins like to jump out of the", "correct": "water", "distractors": ["sky", "sand", "tree", "house", "car", "boat", "plane", "box", "bag", "cup", "hat", "shoe", "bed", "road"]},
+    {"text": "A starfish looks like a", "correct": "star", "distractors": ["moon", "sun", "cloud", "rock", "tree", "flower", "fish", "bird", "bug", "cat", "dog", "car", "boat", "plane"]},
+    {"text": "The ocean is very", "correct": "deep", "distractors": ["high", "tall", "long", "wide", "small", "thin", "hot", "dry", "hard", "soft", "loud", "quiet", "fast", "slow"]},
+    {"text": "Seahorses swim in the", "correct": "sea", "distractors": ["sky", "sand", "tree", "house", "car", "bus", "train", "park", "store", "bank", "road", "hill", "cave", "nest"]}
+  ]
+}

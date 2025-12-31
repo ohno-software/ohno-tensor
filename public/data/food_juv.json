@@ -1,0 +1,17 @@
+{
+  "category": "Fruits & Veggies",
+  "ageRange": "Ages 4-7",
+  "color": "#f44336",
+  "phrases": [
+    {"text": "An apple can be red or", "correct": "green", "distractors": ["blue", "purple", "black", "white", "orange", "pink", "brown", "gray", "silver", "gold", "clear", "dark", "light", "neon"]},
+    {"text": "A banana is", "correct": "yellow", "distractors": ["red", "blue", "green", "purple", "black", "white", "orange", "pink", "brown", "gray", "silver", "gold", "clear", "dark"]},
+    {"text": "Carrots grow in the", "correct": "ground", "distractors": ["sky", "tree", "house", "car", "boat", "plane", "box", "bag", "cup", "hat", "shoe", "bed", "road", "hill"]},
+    {"text": "Grapes grow on a", "correct": "vine", "distractors": ["tree", "bush", "flower", "rock", "cloud", "star", "moon", "sun", "house", "car", "boat", "plane", "bird", "bug"]},
+    {"text": "An orange is the color", "correct": "orange", "distractors": ["red", "blue", "green", "yellow", "purple", "black", "white", "pink", "brown", "gray", "silver", "gold", "clear", "dark"]},
+    {"text": "Corn is", "correct": "yellow", "distractors": ["red", "blue", "green", "purple", "black", "white", "orange", "pink", "brown", "gray", "silver", "gold", "clear", "dark"]},
+    {"text": "A strawberry has tiny", "correct": "seeds", "distractors": ["bugs", "fish", "birds", "cats", "dogs", "cars", "trees", "flowers", "houses", "people", "books", "toys", "food", "clothes"]},
+    {"text": "Broccoli looks like a tiny", "correct": "tree", "distractors": ["flower", "rock", "cloud", "star", "moon", "sun", "house", "car", "boat", "plane", "bird", "bug", "cat", "dog"]},
+    {"text": "Watermelon is red inside and green", "correct": "outside", "distractors": ["inside", "up", "down", "left", "right", "around", "through", "near", "far", "fast", "slow", "high", "low", "loud"]},
+    {"text": "Peas are small and", "correct": "round", "distractors": ["square", "flat", "long", "tall", "big", "thin", "hot", "dry", "hard", "soft", "loud", "quiet", "fast", "slow"]}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "category": "Space",
+  "ageRange": "Ages 7-10",
+  "color": "#03a9f4",
+  "phrases": [
+    {"text": "The Earth goes around the", "correct": "Sun", "distractors": ["Moon", "Mars", "Stars", "Clouds", "Planes", "Birds", "Trees", "Mountains", "Ocean", "City", "House", "Car", "Bus", "Train"]},
+    {"text": "Astronauts travel in a", "correct": "rocket", "distractors": ["car", "boat", "bike", "bus", "train", "plane", "truck", "van", "sled", "skates", "scooter", "balloon", "submarine", "helicopter"]},
+    {"text": "The Moon shines at", "correct": "night", "distractors": ["noon", "morning", "breakfast", "lunch", "school", "work", "play", "dinner", "spring", "summer", "fall", "winter", "today", "tomorrow"]},
+    {"text": "Saturn has beautiful", "correct": "rings", "distractors": ["hats", "shoes", "belts", "gloves", "socks", "shirts", "pants", "coats", "glasses", "watches", "bags", "books", "toys", "games"]},
+    {"text": "A person who goes to space is an", "correct": "astronaut", "distractors": ["doctor", "teacher", "pilot", "driver", "chef", "baker", "artist", "singer", "dancer", "actor", "writer", "nurse", "police", "fireman"]},
+    {"text": "The red planet is called", "correct": "Mars", "distractors": ["Venus", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto", "Mercury", "Earth", "Moon", "Sun", "Star", "Cloud", "Sky", "Space"]},
+    {"text": "Stars look like tiny points of", "correct": "light", "distractors": ["dark", "water", "sand", "dust", "ice", "fire", "smoke", "cloud", "rain", "snow", "wind", "rock", "metal", "glass"]},
+    {"text": "A telescope helps us see", "correct": "planets", "distractors": ["bugs", "fish", "birds", "cats", "dogs", "cars", "trees", "flowers", "houses", "people", "books", "toys", "food", "clothes"]},
+    {"text": "The Milky Way is our", "correct": "galaxy", "distractors": ["town", "city", "state", "country", "planet", "star", "moon", "sun", "house", "school", "park", "store", "bank", "road"]},
+    {"text": "Gravity keeps us on the", "correct": "ground", "distractors": ["ceiling", "wall", "roof", "tree", "cloud", "sky", "moon", "sun", "star", "plane", "bird", "kite", "balloon", "smoke"]}
+  ]
+}

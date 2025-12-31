@@ -1,0 +1,17 @@
+{
+  "category": "Dinosaurs",
+  "ageRange": "Ages 6-9",
+  "color": "#4caf50",
+  "phrases": [
+    {"text": "The T-Rex had very short", "correct": "arms", "distractors": ["legs", "tails", "necks", "teeth", "toes", "ears", "noses", "eyes", "wings", "fins", "horns", "claws", "paws", "hooves"]},
+    {"text": "Dinosaurs hatched from", "correct": "eggs", "distractors": ["seeds", "boxes", "bags", "cups", "hats", "shoes", "cars", "boats", "planes", "trees", "rocks", "clouds", "water", "fire"]},
+    {"text": "A Triceratops had three", "correct": "horns", "distractors": ["tails", "ears", "noses", "eyes", "wings", "fins", "arms", "legs", "toes", "teeth", "claws", "paws", "hooves", "spots"]},
+    {"text": "The long-necked dinosaur was the", "correct": "Brachiosaurus", "distractors": ["T-Rex", "Raptor", "Bird", "Cat", "Dog", "Fish", "Lion", "Tiger", "Bear", "Wolf", "Fox", "Deer", "Horse", "Cow"]},
+    {"text": "Dinosaurs lived a long time", "correct": "ago", "distractors": ["now", "today", "soon", "later", "never", "always", "often", "sometimes", "daily", "weekly", "monthly", "yearly", "fast", "slow"]},
+    {"text": "A person who finds dinosaur bones is a", "correct": "paleontologist", "distractors": ["doctor", "teacher", "pilot", "chef", "baker", "artist", "singer", "dancer", "actor", "writer", "nurse", "police", "fireman", "farmer"]},
+    {"text": "Stegosaurus had plates on its", "correct": "back", "distractors": ["head", "tail", "belly", "neck", "legs", "arms", "toes", "teeth", "eyes", "ears", "nose", "mouth", "tongue", "fur"]},
+    {"text": "Some dinosaurs could", "correct": "fly", "distractors": ["swim", "run", "jump", "walk", "sleep", "eat", "drink", "play", "sing", "dance", "read", "write", "draw", "paint"]},
+    {"text": "Dinosaur bones are found as", "correct": "fossils", "distractors": ["toys", "food", "clothes", "books", "cars", "tools", "money", "gems", "gold", "silver", "iron", "wood", "glass", "plastic"]},
+    {"text": "The Pterodactyl had large", "correct": "wings", "distractors": ["fins", "horns", "tails", "ears", "noses", "eyes", "arms", "legs", "toes", "teeth", "claws", "paws", "hooves", "spots"]}
+  ]
+}

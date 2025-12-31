@@ -1,0 +1,17 @@
+{
+  "category": "Weather",
+  "ageRange": "Ages 5-8",
+  "color": "#ff9800",
+  "phrases": [
+    {"text": "When it rains, we use an", "correct": "umbrella", "distractors": ["hat", "coat", "shoe", "bag", "book", "toy", "key", "cup", "pen", "box", "sock", "belt", "glove", "scarf"]},
+    {"text": "Snow is very", "correct": "cold", "distractors": ["hot", "warm", "dry", "hard", "soft", "loud", "quiet", "fast", "slow", "high", "low", "big", "small", "thin"]},
+    {"text": "The sun is a big ball of", "correct": "fire", "distractors": ["water", "ice", "sand", "dust", "smoke", "cloud", "rain", "snow", "wind", "rock", "metal", "glass", "plastic", "paper"]},
+    {"text": "A rainbow has many", "correct": "colors", "distractors": ["shapes", "sizes", "weights", "sounds", "smells", "tastes", "feels", "looks", "stars", "moons", "suns", "clouds", "birds", "planes"]},
+    {"text": "Wind is moving", "correct": "air", "distractors": ["water", "fire", "sand", "dust", "smoke", "cloud", "rain", "snow", "rock", "metal", "glass", "plastic", "paper", "wood"]},
+    {"text": "Thunder makes a loud", "correct": "noise", "distractors": ["light", "smell", "taste", "feel", "look", "color", "shape", "size", "weight", "heat", "cold", "wind", "rain", "snow"]},
+    {"text": "Lightning is a flash of", "correct": "light", "distractors": ["dark", "water", "sand", "dust", "ice", "fire", "smoke", "cloud", "rain", "snow", "wind", "rock", "metal", "glass"]},
+    {"text": "Clouds are made of", "correct": "water", "distractors": ["fire", "sand", "dust", "smoke", "rock", "metal", "glass", "plastic", "paper", "wood", "cotton", "wool", "silk", "fur"]},
+    {"text": "A tornado looks like a", "correct": "funnel", "distractors": ["box", "ball", "star", "moon", "sun", "tree", "flower", "house", "car", "boat", "plane", "bird", "bug", "cat"]},
+    {"text": "In the fall, leaves change", "correct": "color", "distractors": ["shape", "size", "weight", "sound", "smell", "taste", "feel", "look", "place", "time", "name", "age", "kind", "way"]}
+  ]
+}

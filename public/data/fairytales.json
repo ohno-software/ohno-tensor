@@ -1,0 +1,17 @@
+{
+  "category": "Fairy Tales",
+  "ageRange": "Ages 4-7",
+  "color": "#e91e63",
+  "phrases": [
+    {"text": "Cinderella lost her glass", "correct": "slipper", "distractors": ["hat", "glove", "ring", "bag", "book", "toy", "key", "cup", "pen", "box", "shoe", "sock", "belt", "coat"]},
+    {"text": "The three little pigs built", "correct": "houses", "distractors": ["cars", "boats", "planes", "bikes", "toys", "games", "books", "beds", "chairs", "tables", "desks", "cups", "hats", "shoes"]},
+    {"text": "Little Red Riding Hood met a", "correct": "wolf", "distractors": ["cat", "dog", "bear", "lion", "tiger", "fox", "deer", "horse", "cow", "pig", "sheep", "goat", "duck", "hen"]},
+    {"text": "Jack climbed the giant", "correct": "beanstalk", "distractors": ["tree", "ladder", "mountain", "hill", "wall", "fence", "stairs", "rope", "pole", "tower", "bridge", "road", "path", "river"]},
+    {"text": "The princess kissed the", "correct": "frog", "distractors": ["fish", "bird", "bug", "cat", "dog", "horse", "cow", "pig", "sheep", "goat", "duck", "hen", "rabbit", "mouse"]},
+    {"text": "Snow White lived with seven", "correct": "dwarfs", "distractors": ["cats", "dogs", "birds", "bears", "lions", "tigers", "wolves", "foxes", "deers", "horses", "cows", "pigs", "sheeps", "goats"]},
+    {"text": "The gingerbread man ran very", "correct": "fast", "distractors": ["slow", "high", "low", "up", "down", "left", "right", "inside", "outside", "around", "through", "near", "far", "loud"]},
+    {"text": "Pinocchio's nose grew when he", "correct": "lied", "distractors": ["sang", "danced", "ate", "slept", "ran", "jumped", "walked", "read", "wrote", "drew", "painted", "played", "cried", "laughed"]},
+    {"text": "The ugly duckling became a", "correct": "swan", "distractors": ["goose", "chicken", "turkey", "eagle", "owl", "hawk", "parrot", "penguin", "ostrich", "peacock", "pigeon", "sparrow", "robin", "crow"]},
+    {"text": "Goldilocks ate the bears'", "correct": "porridge", "distractors": ["pizza", "candy", "cake", "soup", "bread", "fish", "eggs", "milk", "cheese", "rice", "corn", "peas", "beans", "fruit"]}
+  ]
+}

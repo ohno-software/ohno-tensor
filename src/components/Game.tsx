@@ -15,12 +15,28 @@ const Game: React.FC<GameProps> = ({ categoryFile, onBack }) => {
   const [score, setScore] = useState(0);
   const [isFinished, setIsFinished] = useState(false);
   const [showHeatmap, setShowHeatmap] = useState(false);
+  const [timerEnabled, setTimerEnabled] = useState(false);
+  const [timeLeft, setTimeLeft] = useState(10);
 
   useEffect(() => {
     fetch(`${import.meta.env.BASE_URL}data/${categoryFile}`)
       .then((res) => res.json())
       .then((json) => setData(json));
   }, [categoryFile]);
+
+  useEffect(() => {
+    let timer: number;
+    if (timerEnabled && !isFinished && !feedback) {
+      if (timeLeft > 0) {
+        timer = window.setInterval(() => {
+          setTimeLeft((prev) => prev - 1);
+        }, 1000);
+      } else {
+        handleWordClick(''); // Trigger "wrong" on timeout
+      }
+    }
+    return () => clearInterval(timer);
+  }, [timerEnabled, timeLeft, isFinished, feedback]);
 
   useEffect(() => {
     if (data && data.phrases[currentPhraseIndex]) {
@@ -33,6 +49,7 @@ const Game: React.FC<GameProps> = ({ categoryFile, onBack }) => {
       }
       setShuffledWords(words);
       setFeedback(null);
+      setTimeLeft(10); // Reset timer for new phrase
     }
   }, [data, currentPhraseIndex]);
 
@@ -51,7 +68,8 @@ const Game: React.FC<GameProps> = ({ categoryFile, onBack }) => {
         }
       }, 1000);
     } else {
-      setFeedback({ message: `Wrong! The correct word was "${phrase.correct}"`, isError: true });
+      const message = word === '' ? `Time's up! The correct word was "${phrase.correct}"` : `Wrong! The correct word was "${phrase.correct}"`;
+      setFeedback({ message, isError: true });
       setTimeout(() => {
         if (currentPhraseIndex < data!.phrases.length - 1) {
           setCurrentPhraseIndex(currentPhraseIndex + 1);
@@ -100,6 +118,12 @@ const Game: React.FC<GameProps> = ({ categoryFile, onBack }) => {
           onClick={() => setShowHeatmap(!showHeatmap)}
         >
           {showHeatmap ? 'Hide Heatmap' : 'Show Heatmap'}
+        </button>
+        <button 
+          className={`timer-toggle ${timerEnabled ? 'active' : ''}`}
+          onClick={() => setTimerEnabled(!timerEnabled)}
+        >
+          {timerEnabled ? `Timer: ${timeLeft}s` : 'Enable Timer'}
         </button>
       </div>
 

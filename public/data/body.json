@@ -1,0 +1,17 @@
+{
+  "category": "My Body",
+  "ageRange": "Ages 4-7",
+  "color": "#795548",
+  "phrases": [
+    {"text": "I see with my", "correct": "eyes", "distractors": ["ears", "noses", "mouths", "hands", "feet", "arms", "legs", "toes", "fingers", "teeth", "tongues", "backs", "bellies", "heads"]},
+    {"text": "I hear with my", "correct": "ears", "distractors": ["eyes", "noses", "mouths", "hands", "feet", "arms", "legs", "toes", "fingers", "teeth", "tongues", "backs", "bellies", "heads"]},
+    {"text": "I smell with my", "correct": "nose", "distractors": ["eyes", "ears", "mouths", "hands", "feet", "arms", "legs", "toes", "fingers", "teeth", "tongues", "backs", "bellies", "heads"]},
+    {"text": "I taste with my", "correct": "tongue", "distractors": ["eyes", "ears", "noses", "hands", "feet", "arms", "legs", "toes", "fingers", "teeth", "backs", "bellies", "heads", "necks"]},
+    {"text": "I walk with my", "correct": "legs", "distractors": ["arms", "hands", "heads", "ears", "noses", "eyes", "mouths", "teeth", "tongues", "backs", "bellies", "necks", "shoulders", "elbows"]},
+    {"text": "I clap with my", "correct": "hands", "distractors": ["feet", "ears", "noses", "eyes", "mouths", "teeth", "tongues", "backs", "bellies", "necks", "shoulders", "elbows", "knees", "toes"]},
+    {"text": "I think with my", "correct": "brain", "distractors": ["heart", "stomach", "lungs", "bones", "blood", "skin", "hair", "teeth", "tongue", "nose", "ear", "eye", "hand", "foot"]},
+    {"text": "I brush my", "correct": "teeth", "distractors": ["eyes", "ears", "noses", "hands", "feet", "arms", "legs", "toes", "fingers", "backs", "bellies", "necks", "shoulders", "elbows"]},
+    {"text": "I wear a hat on my", "correct": "head", "distractors": ["foot", "hand", "ear", "nose", "eye", "mouth", "tooth", "tongue", "back", "belly", "neck", "shoulder", "elbow", "knee"]},
+    {"text": "I have ten", "correct": "fingers", "distractors": ["heads", "noses", "mouths", "tongues", "backs", "bellies", "necks", "shoulders", "elbows", "knees", "ears", "eyes", "arms", "legs"]}
+  ]
+}

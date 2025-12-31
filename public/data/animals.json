@@ -1,0 +1,17 @@
+{
+  "category": "Animals",
+  "ageRange": "Ages 5-8",
+  "color": "#ffeb3b",
+  "phrases": [
+    {"text": "The cat says", "correct": "meow", "distractors": ["woof", "moo", "oink", "quack", "roar", "hiss", "cluck", "neigh", "baa", "buzz", "chirp", "squeak", "ribbit", "howl"]},
+    {"text": "A big gray elephant has a long", "correct": "trunk", "distractors": ["tail", "ear", "leg", "nose", "wing", "horn", "fin", "beak", "claw", "paw", "hoof", "shell", "mane", "tusk"]},
+    {"text": "The yellow duck swims in the", "correct": "pond", "distractors": ["sky", "tree", "house", "car", "bed", "box", "sand", "snow", "fire", "grass", "road", "hill", "cave", "nest"]},
+    {"text": "A rabbit likes to eat", "correct": "carrots", "distractors": ["pizza", "candy", "meat", "bread", "fish", "eggs", "milk", "cheese", "cake", "soup", "rice", "corn", "peas", "beans"]},
+    {"text": "The lion is the king of the", "correct": "jungle", "distractors": ["ocean", "city", "farm", "moon", "school", "park", "store", "bank", "pool", "yard", "room", "desk", "bus", "train"]},
+    {"text": "A spider has eight", "correct": "legs", "distractors": ["eyes", "wings", "arms", "tails", "ears", "noses", "mouths", "heads", "fingers", "toes", "teeth", "horns", "fins", "beaks"]},
+    {"text": "The cow gives us fresh", "correct": "milk", "distractors": ["juice", "water", "soda", "tea", "coffee", "honey", "oil", "ink", "glue", "paint", "soup", "wine", "beer", "coke"]},
+    {"text": "A bird builds a", "correct": "nest", "distractors": ["house", "cave", "hole", "tent", "barn", "shed", "box", "bag", "cup", "hat", "shoe", "car", "boat", "plane"]},
+    {"text": "The frog jumps on a lily", "correct": "pad", "distractors": ["rock", "log", "tree", "leaf", "stick", "boat", "fish", "bug", "shoe", "ball", "box", "cup", "hat", "bag"]},
+    {"text": "A dog wags its", "correct": "tail", "distractors": ["ear", "nose", "paw", "head", "tongue", "leg", "eye", "tooth", "back", "neck", "belly", "fur", "bone", "toy"]}
+  ]
+}
