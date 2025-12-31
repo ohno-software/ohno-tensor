@@ -22,26 +22,32 @@ const About: React.FC<AboutProps> = ({ onBack }) => {
         <section>
           <h3>What is a Tensor?</h3>
           <p>
-            Imagine a giant tray of cupcakes. If you have one row of cupcakes, that's a list. 
-            If you have many rows, that's a grid. In the world of computers, we call these 
-            grids <strong>Matrices</strong> or <strong>Tensors</strong>.
+            A <strong>Tensor</strong> is a mathematical structure used to organize data. 
+            While a simple list is one-dimensional, a <strong>Matrix</strong> or Tensor 
+            organizes information into grids of rows and columns.
           </p>
           <p>
-            A Tensor is just a fancy way of saying "a big box of numbers." Computers use 
-            these boxes to store everything they know!
+            In modern computing, Tensors are the primary way systems store and process 
+            complex patterns. They allow computers to look at many different possibilities 
+            all at once.
           </p>
         </section>
 
         <section>
           <h3>How This Game Works</h3>
           <p>
-            In this game, the words are hidden in a <strong>Matrix Grid</strong>. When an AI 
-            tries to finish a sentence, it looks at a grid just like this one. It calculates 
-            which word is most likely to come next. 
+            When an AI predicts the next word in a sentence, it processes a matrix of 
+            probabilities. It calculates which word has the highest mathematical 
+            likelihood of appearing next.
           </p>
           <p>
-            When you turn on the <strong>Heatmap</strong>, you are seeing exactly what the 
-            computer sees—a grid of possibilities!
+            In <strong>ohno-tensor</strong>, we've removed the computer's decision-making. 
+            Instead, we're using <strong>REAL intelligence—YOUR intelligence</strong>. 
+            You are the engine completing the pattern.
+          </p>
+          <p>
+            When you enable the <strong>Heatmap</strong>, you see the same grid of 
+            possibilities an AI would use, but you make the final choice.
           </p>
         </section>
       </div>

@@ -27,6 +27,15 @@ header h1 {
 .subtitle {
   color: #008f11;
   font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.powered-by {
+  color: #ff00ff;
+  font-size: 0.9rem;
+  font-style: italic;
+  margin-top: 0;
+  opacity: 0.8;
 }
 
 .category-selector {

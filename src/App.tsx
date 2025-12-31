@@ -21,6 +21,7 @@ function App() {
       <header>
         <h1>ohno-tensor</h1>
         <p className="subtitle">Human Completion Engine</p>
+        <p className="powered-by">powered by real intelligence</p>
       </header>
 
       <main>
