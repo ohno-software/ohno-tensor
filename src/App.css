@@ -257,15 +257,50 @@ footer {
   position: relative;
 }
 
-.prob-text {
-  position: absolute;
-  bottom: 2px;
-  right: 2px;
-  font-size: 0.6rem;
-  color: #000;
-  font-weight: bold;
-  background: rgba(255, 255, 255, 0.7);
-  padding: 1px 3px;
-  border-radius: 2px;
-  pointer-events: none;
+.link-button {
+  background: none;
+  border: none;
+  color: #00ff41;
+  text-decoration: underline;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: inherit;
+  padding: 0;
+}
+
+.link-button:hover {
+  color: #fff;
+}
+
+.about-container {
+  max-width: 800px;
+  text-align: left;
+  background: #1a1a1a;
+  padding: 2rem;
+  border-radius: 8px;
+  border: 1px solid #333;
+}
+
+.about-container h2 {
+  color: #00ff41;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.about-content section {
+  margin-bottom: 2rem;
+}
+
+.about-content h3 {
+  color: #ff00ff;
+  margin-bottom: 0.5rem;
+}
+
+.about-content p {
+  line-height: 1.6;
+  color: #ccc;
+}
+
+.about-content strong {
+  color: #00ff41;
 }

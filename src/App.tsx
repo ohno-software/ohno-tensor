@@ -2,11 +2,13 @@ import { useState, useEffect } from 'react'
 import './App.css'
 import CategorySelector from './components/CategorySelector'
 import Game from './components/Game'
+import About from './components/About'
 import type { CategoryManifestItem } from './types'
 
 function App() {
   const [categories, setCategories] = useState<CategoryManifestItem[]>([])
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null)
+  const [showAbout, setShowAbout] = useState(false)
 
   useEffect(() => {
     fetch(`${import.meta.env.BASE_URL}data/categories.json`)
@@ -22,7 +24,9 @@ function App() {
       </header>
 
       <main>
-        {!selectedCategory ? (
+        {showAbout ? (
+          <About onBack={() => setShowAbout(false)} />
+        ) : !selectedCategory ? (
           <CategorySelector 
             categories={categories} 
             onSelect={(cat) => setSelectedCategory(cat)} 
@@ -36,7 +40,7 @@ function App() {
       </main>
 
       <footer>
-        <p>&copy; 2025 ohno-tensor</p>
+        <p>&copy; 2025 ohno-tensor | <button className="link-button" onClick={() => setShowAbout(true)}>About this game</button></p>
       </footer>
     </div>
   )
