@@ -3,10 +3,17 @@
   margin: 0 auto;
   padding: 2rem;
   text-align: center;
-  font-family: 'Courier New', Courier, monospace;
+  font-family: 'JetBrains Mono', 'Fira Code', 'Courier New', Courier, monospace;
   background-color: #0a0a0a;
   color: #00ff41;
   min-height: 100vh;
+  box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+  #root {
+    padding: 1rem;
+  }
 }
 
 .app-container {
@@ -14,6 +21,7 @@
   flex-direction: column;
   align-items: center;
   gap: 2rem;
+  width: 100%;
 }
 
 header h1 {
@@ -22,6 +30,13 @@ header h1 {
   letter-spacing: 0.5rem;
   text-transform: uppercase;
   text-shadow: 0 0 10px #00ff41;
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.8rem;
+    letter-spacing: 0.2rem;
+  }
 }
 
 .subtitle {
@@ -46,10 +61,16 @@ header h1 {
 
 .category-list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
   gap: 1rem;
   width: 100%;
   max-width: 800px;
+}
+
+@media (max-width: 400px) {
+  .category-list {
+    grid-template-columns: 1fr;
+  }
 }
 
 .category-button {
@@ -84,6 +105,14 @@ header h1 {
   border: 1px solid #333;
   width: 100%;
   max-width: 600px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+  .phrase-display {
+    font-size: 1.1rem;
+    padding: 1rem;
+  }
 }
 
 .phrase-blank {
@@ -100,6 +129,8 @@ header h1 {
   background: #333;
   padding: 4px;
   border: 2px solid #00ff41;
+  max-width: 100%;
+  overflow-x: auto;
 }
 
 .matrix-row {
@@ -117,6 +148,32 @@ header h1 {
   overflow: hidden;
   text-overflow: ellipsis;
   transition: all 0.2s;
+  position: relative;
+}
+
+@media (max-width: 600px) {
+  .matrix-cell {
+    width: 60px;
+    height: 60px;
+    font-size: 0.6rem;
+  }
+  
+  .matrix-grid {
+    gap: 2px;
+    padding: 2px;
+  }
+  
+  .matrix-row {
+    gap: 2px;
+  }
+}
+
+@media (max-width: 350px) {
+  .matrix-cell {
+    width: 50px;
+    height: 50px;
+    font-size: 0.5rem;
+  }
 }
 
 .matrix-cell.white {
@@ -139,6 +196,29 @@ header h1 {
   padding: 5px;
   text-align: center;
   word-break: break-word;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .word-text {
+    padding: 2px;
+    line-height: 1;
+  }
+}
+
+.prob-text {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  font-size: 0.6rem;
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+@media (max-width: 600px) {
+  .prob-text {
+    font-size: 0.4rem;
+  }
 }
 
 .feedback {
@@ -182,8 +262,18 @@ footer {
   font-size: 0.8rem;
 }
 
+@media (max-width: 600px) {
+  footer {
+    margin-top: 2rem;
+  }
+}
+
 .game-controls {
   margin-bottom: 1rem;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
 }
 
 .heatmap-toggle {
@@ -219,7 +309,13 @@ footer {
   transition: all 0.3s;
   border-radius: 20px;
   font-size: 0.9rem;
-  margin-left: 1rem;
+}
+
+@media (max-width: 600px) {
+  .heatmap-toggle, .timer-toggle {
+    padding: 0.4rem 1rem;
+    font-size: 0.8rem;
+  }
 }
 
 .timer-toggle:hover {
@@ -262,10 +358,6 @@ footer {
   border-radius: 10px;
 }
 
-.matrix-cell {
-  position: relative;
-}
-
 .link-button {
   background: none;
   border: none;
@@ -288,26 +380,26 @@ footer {
   padding: 2rem;
   border-radius: 8px;
   border: 1px solid #333;
+  box-sizing: border-box;
 }
 
-.about-container h2 {
-  color: #00ff41;
-  text-align: center;
-  margin-bottom: 2rem;
-}
-
-.about-content section {
-  margin-bottom: 2rem;
-}
-
-.about-content h3 {
-  color: #ff00ff;
-  margin-bottom: 0.5rem;
-}
-
-.about-content p {
-  line-height: 1.6;
-  color: #ccc;
+@media (max-width: 600px) {
+  .about-container {
+    padding: 1rem;
+  }
+  
+  .about-container h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .about-content h3 {
+    font-size: 1.1rem;
+  }
+  
+  .about-content p {
+    font-size: 0.9rem;
+  }
 }
 
 .about-content strong {
