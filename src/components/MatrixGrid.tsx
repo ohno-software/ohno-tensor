@@ -5,9 +5,10 @@ interface MatrixGridProps {
   onWordClick: (word: string) => void;
   showHeatmap?: boolean;
   correctWord?: string;
+  firstLetterRevealed?: boolean;
 }
 
-const MatrixGrid: React.FC<MatrixGridProps> = ({ words, onWordClick, showHeatmap, correctWord }) => {
+const MatrixGrid: React.FC<MatrixGridProps> = ({ words, onWordClick, showHeatmap, correctWord, firstLetterRevealed }) => {
   const gridSize = 5;
   let wordIndex = 0;
 
@@ -25,6 +26,10 @@ const MatrixGrid: React.FC<MatrixGridProps> = ({ words, onWordClick, showHeatmap
     return `rgba(0, 255, 65, ${opacity})`;
   };
 
+  // Highlight cells that match the revealed first letter
+  const shouldHighlightFirstLetter = firstLetterRevealed && correctWord;
+  const firstLetter = correctWord?.[0]?.toLowerCase() || '';
+
   return (
     <div className="matrix-container">
       <div className="matrix-grid">
@@ -35,11 +40,17 @@ const MatrixGrid: React.FC<MatrixGridProps> = ({ words, onWordClick, showHeatmap
               const currentIndex = wordIndex;
               const word = isWhite ? words[wordIndex++] : null;
               const prob = isWhite ? probabilities[currentIndex] : 0;
+              
+              // Check if this word starts with the revealed letter
+              const matchesFirstLetter = shouldHighlightFirstLetter && 
+                word && 
+                firstLetter &&
+                word.toLowerCase().startsWith(firstLetter);
 
               return (
                 <div
                   key={colIndex}
-                  className={`matrix-cell ${isWhite ? 'white' : 'black'}`}
+                  className={`matrix-cell ${isWhite ? 'white' : 'black'} ${matchesFirstLetter ? 'highlight-letter' : ''}`}
                   style={showHeatmap && isWhite ? { backgroundColor: getHeatmapColor(prob) } : {}}
                   onClick={() => isWhite && word && onWordClick(word)}
                 >
